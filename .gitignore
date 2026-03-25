@@ -44,11 +44,6 @@ env/
 *~
 .DS_Store
 
-# Database
-*.db
-*.sqlite
-*.sqlite3
-
 # Scrapy
 .scrapy/
 scrapy.egg-info/
